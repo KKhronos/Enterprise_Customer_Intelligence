@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765249908905,
+      "tag": "0000_steady_firebrand",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765250172617,
+      "tag": "0001_striped_lethal_legion",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765252378723,
+      "tag": "0002_little_lockheed",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1765348829144,
+      "tag": "0003_mixed_sue_storm",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1765350178855,
+      "tag": "0004_deep_domino",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1765437279384,
+      "tag": "0005_parallel_living_lightning",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1765536293702,
+      "tag": "0006_fat_cargill",
+      "breakpoints": true
+    }
+  ]
+}
